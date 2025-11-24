@@ -158,3 +158,7 @@ Se algum teste falhar, você pode:
 As constantes do sistema são definidas no início dos arquivos:
 - `TAMGRANULO 3` - Tamanho de cada setor em caracteres
 - `TAMMEMORIA 30` - Número total de setores disponíveis
+  
+## Autores: 
+-  Flávia Marcella Gonçalves Moreira: 2024.1.08.025
+-  Larissa Rodrigues de Ávila: 2024.1.08.031
