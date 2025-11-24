@@ -72,11 +72,11 @@ gcc -Wall -Wextra -std=c99 -o output/test_completo.exe src/test_completo.c
 
 ## Vantagens da Nova Arquitetura
 
-✅ **Modularidade**: Separação clara entre lógica de negócio e interface
-✅ **Testabilidade**: Testes usam exatamente o mesmo código de produção
-✅ **Manutenibilidade**: Mudanças na biblioteca automaticamente afetam testes
-✅ **Reutilização**: Biblioteca pode ser usada em outros projetos
-✅ **Consistência**: Garante que testes validam o código real, não uma cópia
+- ✅ **Modularidade**: Separação clara entre lógica de negócio e interface
+- ✅ **Testabilidade**: Testes usam exatamente o mesmo código de produção
+- ✅ **Manutenibilidade**: Mudanças na biblioteca automaticamente afetam testes
+- ✅ **Reutilização**: Biblioteca pode ser usada em outros projetos
+- ✅ **Consistência**: Garante que testes validam o código real, não uma cópia
 
 ## Funcionalidades
 
