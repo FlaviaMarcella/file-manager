@@ -162,3 +162,4 @@ As constantes do sistema são definidas no início dos arquivos:
 ## Autores: 
 -  Flávia Marcella Gonçalves Moreira: 2024.1.08.025
 -  Larissa Rodrigues de Ávila: 2024.1.08.031
+-  Vinicius Ribeiro da Silva do Carmo: 2023.2.08.003
